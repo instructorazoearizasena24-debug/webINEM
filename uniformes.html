@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>
+   INEM SOLEDAD
+  </title>
+  <meta charset="utf-8"/>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat|Allerta" rel="stylesheet"/>
+  <link href="css/invie.css" rel="stylesheet">
+   <meta content="width=device-width, initial-scale=1, user-scalable=no" name="viewport"/>
+  </link>
+ </head>
+ <body>
+  <header class="header background">
+   <!-- header -->
+   <div class="container">
+    <figure class="logotype">
+     <!-- logotipo -->
+     <img alt="invie-logo" height="160" src="images/logo-inem.png" srcset="images/logo-inem2x.png 1px, images/logo-inem2x.png" width="160"/>
+    </figure>
+    <span class="burguer-button icon-menu" id="burguer-button">
+    </span>
+    <nav class="menu" id="menu">
+     <!-- menu -->
+     <ul>
+      <li>
+       <a href="index.html">
+        Inicio
+       </a>
+      </li>
+      <li>
+       <a href="modalidades.html">
+        Modalidades
+       </a>
+      </li>
+      <li>
+       <a href="foroacademico.html">
+        Foro Academico
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <div class="page-wrap">
+  </div>
+</section>
+  <section class="guitarras container" id="guitarras">
+   <!-- guitarras -->
+   <h2>
+    UNIFORMES
+   </h2>
+   <!-- titulo -->
+   <article class="guitarra">
+    <!-- guitarras 1 -->
+    <img alt="Guitarra invie acustica" class="right" data-src="images/invie-acustica.png|invie-acustica2x.png" width="270"/>
+    <div class="container-guitarra-a">
+     <h2 class="title-b">
+     Uniforme Modalidad Humanidades
+     </h2>
+         </div>
+   </article>
+   <article class="guitarra b">
+    <!-- guitarras 2 -->
+    <img alt="Guitarra invie classic" class="left" data-src="images/invie-classic.png|invie-classic2x.png" width="280"/>
+    <div class="container-guitarra-b">
+     <h2 class="title-b">
+      Uniforme Modalidad Ambiental
+     </h2>
+        </article>
+  </section>
+  <footer class="footer site-footer">
+   <div class="container">
+    <div class="contact">
+     <img alt="Logo Blanco" data-src="images/invie-white.png|invie-white2x.png"/>
+     <a href="tel:+573005243527">
+      <strong>
+       Teléfono
+      </strong>
+      <span>
+       3005243527
+      </span>
+     </a>
+     <a href="mailto:invie.question@envie.com">
+      <strong>
+       Email
+      </strong>
+      <span>
+       invie.question@envie.com
+      </span>
+     </a>
+    </div>
+    <form class="form">
+     <div class="col1">
+      <label for="Name">
+       Nombre
+      </label>
+      <input id="Name" name="nombre" placeholder="esribe tu nombre" required="" type="text"/>
+      <label for="email">
+       Email
+      </label>
+      <input id="email" name="email" placeholder="escribe tu correo" required="" type="email"/>
+      <div class="sexo">
+       <label for="mujer">
+       </label>
+       <input checked="" id="mujer" name="sexo" type="radio" value="mujer"/>
+       mujer
+       <label for="hombre">
+       </label>
+       <input id="hombre" name="sexo" type="radio" value="hombre"/>
+       hombre
+      </div>
+      <div class="intereses">
+       <label for="cotizacion">
+       </label>
+       <input checked="" id="cotizacion" name="intereses" type="checkbox" value="cotizacion"/>
+       Cotizacion
+       <label for="reclamos">
+       </label>
+       <input id="reclamos" name="intereses" type="checkbox" value="reclamos"/>
+       Reclamos
+       <label for="comentarios">
+       </label>
+       <input id="comentarios" name="intereses" type="checkbox" value="comentarios"/>
+       Comentarios
+       <label for="otros">
+       </label>
+       <input id="otros" name="intereses" type="checkbox" value="otros"/>
+       otros
+      </div>
+     </div>
+     <div class="col2">
+      <label for="mensaje">
+       Mensaje
+      </label>
+      <textarea cols="30" id="mensaje" name="mensaje" rows="5"></textarea>
+      <input class="button" type="submit" value="enviar"/>
+     </div>
+    </form>
+   </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/blazy/1.8.2/blazy.min.js">
+  </script>
+  <script>
+   var consulta = window.matchMedia('(max-width: 500px)');
+			consulta.addListener(mediaQuery);
+
+			var $burguerButton = document.getElementById('burguer-button');
+			var $menu = document.getElementById('menu');
+			function toggleMenu(){
+				$menu.classList.toggle('active')
+			};
+
+			function mediaQuery(){
+				if (consulta.matches) {
+					console.log('se cumplio la condicion');
+					$burguerButton.addEventListener('touchstart',  toggleMenu);
+				} else{
+					console.log('no se cumplio la condicion');
+					$burguerButton.removeEventListener('touchstart',  toggleMenu);
+				}
+			}
+			mediaQuery();
+
+			var bLazy = new Blazy({
+    			selector: 'img'
+			});
+  </script>
+ </body>
+</html>

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>
+   Invie-tus mejores guitarras
+  </title>
+  <meta charset="utf-8"/>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat|Allerta" rel="stylesheet"/>
+  <link href="css/invie.css" rel="stylesheet">
+   <meta content="width=device-width, initial-scale=1, user-scalable=no" name="viewport"/>
+  </link>
+ </head>
+ <body>
+  <header class="header background">
+   <!-- header -->
+   <div class="container">
+    <figure class="logotype">
+     <!-- logotipo -->
+     <img alt="invie-logo" height="60" src="images/invie.png" srcset="images/invie.png 1px, images/invie2x.png" width="186"/>
+    </figure>
+    <span class="burguer-button icon-menu" id="burguer-button">
+    </span>
+    <nav class="menu" id="menu">
+     <!-- menu -->
+     <ul>
+      <li>
+       <a href="index.html">
+        Home
+       </a>
+      </li>
+      <li>
+       <a href="index.html#guitarras">
+        Guitarras
+       </a>
+      </li>
+      <li>
+       <a href="precios.html">
+        Precios
+       </a>
+      </li>
+     </ul>
+    </nav>
+   </div>
+  </header>
+  <div class="page-wrap">
+   <section class="tableinvie">
+    <div class="container">
+     <table>
+      <thead>
+       <tr>
+        <th>
+         Modelo
+        </th>
+        <th>
+         Precio
+        </th>
+        <th>
+         Descripción
+        </th>
+       </tr>
+      </thead>
+      <tbody>
+       <tr>
+        <td>
+         Invie Classic
+        </td>
+        <td>
+         $5000000
+        </td>
+        <td>
+         La guitarra mejor equipada para convertirte en un rockstar. Todos sus elementos son muy pro
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Invie Acustica
+        </td>
+        <td>
+         $5000000
+        </td>
+        <td>
+         La guitarra mejor equipada para convertirte en un rockstar. Todos sus elementos son muy pro
+        </td>
+       </tr>
+       <tr>
+        <td>
+         Invie White
+        </td>
+        <td>
+         $5000000
+        </td>
+        <td>
+         La guitarra mejor equipada para convertirte en un rockstar. Todos sus elementos son muy pro
+        </td>
+       </tr>
+      </tbody>
+     </table>
+    </div>
+   </section>
+  </div>
+  <footer class="footer site-footer">
+   <div class="container">
+    <div class="contact">
+     <img alt="Logo Blanco" data-src="images/invie-white.png|invie-white2x.png"/>
+     <a href="tel:+573005243527">
+      <strong>
+       Teléfono
+      </strong>
+      <span>
+       3005243527
+      </span>
+     </a>
+     <a href="mailto:invie.question@envie.com">
+      <strong>
+       Email
+      </strong>
+      <span>
+       invie.question@envie.com
+      </span>
+     </a>
+    </div>
+    <form class="form">
+     <div class="col1">
+      <label for="Name">
+       Nombre
+      </label>
+      <input id="Name" name="nombre" placeholder="esribe tu nombre" required="" type="text"/>
+      <label for="email">
+       Email
+      </label>
+      <input id="email" name="email" placeholder="escribe tu correo" required="" type="email"/>
+      <div class="sexo">
+       <label for="mujer">
+       </label>
+       <input checked="" id="mujer" name="sexo" type="radio" value="mujer"/>
+       mujer
+       <label for="hombre">
+       </label>
+       <input id="hombre" name="sexo" type="radio" value="hombre"/>
+       hombre
+      </div>
+      <div class="intereses">
+       <label for="cotizacion">
+       </label>
+       <input checked="" id="cotizacion" name="intereses" type="checkbox" value="cotizacion"/>
+       Cotizacion
+       <label for="reclamos">
+       </label>
+       <input id="reclamos" name="intereses" type="checkbox" value="reclamos"/>
+       Reclamos
+       <label for="comentarios">
+       </label>
+       <input id="comentarios" name="intereses" type="checkbox" value="comentarios"/>
+       Comentarios
+       <label for="otros">
+       </label>
+       <input id="otros" name="intereses" type="checkbox" value="otros"/>
+       otros
+      </div>
+     </div>
+     <div class="col2">
+      <label for="mensaje">
+       Mensaje
+      </label>
+      <textarea cols="30" id="mensaje" name="mensaje" rows="5"></textarea>
+      <input class="button" type="submit" value="enviar"/>
+     </div>
+    </form>
+   </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/blazy/1.8.2/blazy.min.js">
+  </script>
+  <script>
+   var consulta = window.matchMedia('(max-width: 500px)');
+			consulta.addListener(mediaQuery);
+
+			var $burguerButton = document.getElementById('burguer-button');
+			var $menu = document.getElementById('menu');
+			function toggleMenu(){
+				$menu.classList.toggle('active')
+			};
+
+			function mediaQuery(){
+				if (consulta.matches) {
+					console.log('se cumplio la condicion');
+					$burguerButton.addEventListener('touchstart',  toggleMenu);
+				} else{
+					console.log('no se cumplio la condicion');
+					$burguerButton.removeEventListener('touchstart',  toggleMenu);
+				}
+			}
+			mediaQuery();
+
+			var bLazy = new Blazy({
+    			selector: 'img'
+			});
+  </script>
+ </body>
+</html>
